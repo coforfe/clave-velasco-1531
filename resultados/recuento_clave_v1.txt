@@ -1,0 +1,19 @@
+Clave de Velasco, copia v1: 298 entradas
+
+Por folio y grado de duda
+ folio  | sin duda  | dudosa  | sin leer  | total 
+ 118r   |    35     |   18    |     2     |   55  
+ 118v   |    37     |   25    |    15     |   77  
+ 119r   |    42     |   18    |     9     |   69  
+ 119v   |    39     |   26    |     2     |   67  
+ 120r   |    22     |    8    |     0     |   30  
+ total  |    175    |   95    |    28     |  298  
+
+Palabras clave leídas (sin contar las que llevan ¿?): 255
+Palabras clave repetidas: 3
+  cuervo: 24 (don Antonio de Velasco), 52 (el obispo de Zamora)
+  hierro: 125 (presente), 235 (el capitán general)
+  sabueso: 133 (¿…?), 218 (el conde de Oliva)
+
+En claro repetido: 1
+  el obispo de palencia: 30 (cerceta), 269 (suspiro)
