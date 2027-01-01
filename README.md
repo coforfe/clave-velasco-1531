@@ -29,7 +29,7 @@ This is a historical and linguistic study. "Cipher", "key" and "decipher" refer 
 ### What we do not know
 
 - **Who don Francisco de Velasco is.** We have not identified him.
-- **Whether any letters were written with this key.** We have only looked at the neighbouring leaves and a few more of the volume (images 1-15 and 126-146).
+- **Whether any letters were written with this key.** We have found none, neither in volume RES/17 nor in PARES (details in [What next](#what-next)). A letter in clear text with a stray code word, such as a bird name, cannot be told apart in a thumbnail.
 - **The alphabet signs one by one.** They can be seen in the image, but we have not drawn or described them.
 
 ## Context and people
@@ -104,7 +104,10 @@ There is no reading test, because there is no ciphertext to read.
 
 1. Read again the 123 doubtful or unread entries, starting with the repeated words.
 2. Draw or describe the 43 alphabet signs and the three nulls.
-3. Look for letters written with this key: the rest of volume RES/17 and the archive of the Dukes of Frías (Sección Nobleza of the Archivo Histórico Nacional, in PARES).
+3. Read the volume's letters of 1531-1534 one by one, in case they carry code words in clear. The search for letters in the sign alphabet is done (1 January 2027) and found nothing:
+   - **RES/17:** we looked at thumbnails of all 203 images in the viewer. No letter is written in these signs.
+   - **Archive of the Dukes of Frías** (Archivo Histórico de la Nobleza, in PARES). "Frías cifrada" gives 12 items. Ten are from the 17th century. FRIAS,C.1407,D.22 has no date and no images. FRIAS,C.128,D.17 is don García's letter to the Marquis of Villena (1516): it uses another system and Cyphersolver has already read it (`villena1516`).
+   - "cifra Francisco de Velasco" and "cifra Condestable" give nothing from these years.
 4. Identify don Francisco de Velasco.
 
 ## How to reproduce it

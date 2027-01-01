@@ -29,7 +29,7 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 ### Lo que no sabemos
 
 - **Quién es don Francisco de Velasco.** No lo hemos identificado.
-- **Si hay cartas escritas con esta clave.** Solo hemos mirado las hojas vecinas y unas pocas más del tomo (imágenes 1-15 y 126-146).
+- **Si hay cartas escritas con esta clave.** No hemos encontrado ninguna, ni en el tomo RES/17 ni en PARES (detalle en [Qué falta](#qué-falta)). Una carta en claro con alguna palabra clave suelta, como un nombre de ave, no se distingue en miniatura.
 - **Los signos del alfabeto uno a uno.** Se ven en la imagen, pero no los hemos dibujado ni descrito.
 
 ## Contexto y personas
@@ -104,7 +104,10 @@ No hay prueba de lectura, porque no hay texto cifrado que leer.
 
 1. Volver a leer las 123 entradas dudosas o sin leer, empezando por las palabras repetidas.
 2. Dibujar o describir los 43 signos del alfabeto y los tres nulos.
-3. Buscar cartas escritas con esta clave: el resto del tomo RES/17 y el archivo de los duques de Frías (Sección Nobleza del Archivo Histórico Nacional, en PARES).
+3. Leer una a una las cartas de 1531-1534 del tomo, por si llevan palabras clave en claro. La búsqueda de cartas con el alfabeto de signos está hecha (1-1-2027) y no ha dado nada:
+   - **RES/17:** hemos mirado en miniatura las 203 imágenes del visor. Ninguna carta está escrita con estos signos.
+   - **Archivo de los duques de Frías** (Archivo Histórico de la Nobleza, en PARES). «Frías cifrada» da 12 piezas. Diez son del siglo XVII. FRIAS,C.1407,D.22 no tiene fecha ni imágenes. FRIAS,C.128,D.17 es la carta de don García al marqués de Villena (1516): usa otro sistema y ya la ha leído Cyphersolver (`villena1516`).
+   - «cifra Francisco de Velasco» y «cifra Condestable» no dan nada de estos años.
 4. Identificar a don Francisco de Velasco.
 
 ## Cómo reproducirlo
